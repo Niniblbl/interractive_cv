@@ -30,4 +30,4 @@ Et quelques surprises : la lampe s'allume, la tour de PC démarre avec ses venti
 
 ## Lancer en local
 
-Ouvre simplement `index.html` dans un navigateur récent (une connexion internet est nécessaire pour charger Three.js et les polices).
+Ouvre simplement `index.html` dans un navigateur récent (une connexion internet est nécessaire pour charger Three.js et les polices) ou bien clique sur le lien: **[Voir le site en ligne](https://niniblbl.github.io/interractive_cv/)**
