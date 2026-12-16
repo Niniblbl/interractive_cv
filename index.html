@@ -72,6 +72,8 @@ html,body{height:100%;overflow:hidden}
 .cert div{border:2px solid var(--line);border-radius:16px;padding:14px}
 .cert b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px;line-height:1.2}
 .cert span{color:var(--soft);font-size:14px}
+.lnk{color:var(--acc);font-weight:700}
+.tl .chips{padding-left:0}.tl .chips li{margin:0}.tl .chips li::before{display:none}
 .intro{text-align:center;width:min(420px,100%)}.intro h2{margin:0 0 10px}.intro .btn{padding:8px 34px;font-size:17px;cursor:pointer}
 </style>
 <div class="veil" id="veil" aria-hidden="true">
@@ -148,12 +150,14 @@ formation:['Formation','Diplôme d\'ingénieure prévu en 2028',`
 <li class="now"><span class="when">2023 – 2028 · Brest</span><h3>ISEN · Diplôme d'ingénieur informatique et réseaux (bac+5)</h3><p>Années 1 et 2 : prépa intégrée, Cycle Informatique et Réseaux (CIR). Année 3 : cycle ingénieur généraliste.</p></li>
 <li><span class="when">2020 – 2023 · Brest</span><h3>Lycée Sainte-Anne · Baccalauréat général, section européenne</h3><p>Spécialités Mathématiques et NSI (Numérique et Sciences de l'Informatique).</p></li>
 </ul>`],
-projets:['Projets','Ce que j\'ai construit à l\'ISEN',`
+projets:['Projets','Ce que j\'ai construit, à l\'ISEN et sur mon temps libre',`
 <ul class="tl">
-<li><h3>Site d'arbre généalogique</h3><p>Gestion et affichage d'un arbre généalogique en pages web.</p><ul class="chips" style="margin-top:8px"><li>C</li><li>HTML</li><li>CSS</li></ul></li>
-<li><h3>Calculateur de distances sur la carte de France</h3><p>Outil de calcul de distances entre villes avec interface graphique.</p><ul class="chips" style="margin-top:8px"><li>C++</li><li>SQL</li><li>Qt</li></ul></li>
-<li><h3>Carte de France dynamique et interactive</h3><p>Carte web interactive.</p><ul class="chips" style="margin-top:8px"><li>HTML</li><li>JavaScript</li><li>PHP</li></ul></li>
-<li><h3>Application web avec authentification et chat en temps réel</h3><p>Connexion des utilisateurs et messagerie instantanée.</p><ul class="chips" style="margin-top:8px"><li>API REST</li><li>AJAX</li><li>JSON</li><li>WebSocket</li></ul></li>
+<li class="now"><span class="when">2026 · projet personnel</span><h3>Détecteur d'attaques dans des logs</h3><p>Outil qui analyse les logs SSH et web (Apache, Nginx) et repère force brute, comptes compromis, scans, injections SQL et XSS, avec un rapport et la technique MITRE ATT&amp;CK de chaque alerte.</p><ul class="chips" style="margin-top:8px"><li>Python</li><li>Regex</li><li>MITRE ATT&amp;CK</li><li>pytest</li></ul><p><a class="lnk" href="https://github.com/Niniblbl/Detecteur-d-attaques-dans-des-logs" target="_blank" rel="noopener">Voir sur GitHub</a></p></li>
+<li class="now"><span class="when">2026 · projet personnel</span><h3>Ce bureau en 3D</h3><p>Mon CV interactif : une scène 3D codée à la main, sans modèle importé, avec zoom de caméra et mode nuit.</p><ul class="chips" style="margin-top:8px"><li>JavaScript</li><li>Three.js</li><li>WebGL</li></ul><p><a class="lnk" href="https://github.com/Niniblbl/interractive_cv" target="_blank" rel="noopener">Voir sur GitHub</a></p></li>
+<li><span class="when">ISEN A2 · 2025, sécurisé en 2026</span><h3>Carte des installations solaires en France</h3><p>Application web en binôme : carte interactive, recherche, statistiques et interface d'administration. Reprise en 2026 pour corriger ses failles (mots de passe dans le code, routes admin non protégées, XSS).</p><ul class="chips" style="margin-top:8px"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Leaflet</li></ul><p><a class="lnk" href="https://github.com/Niniblbl/carte-panneaux-solaires" target="_blank" rel="noopener">Voir sur GitHub</a></p></li>
+<li><span class="when">ISEN</span><h3>Application web avec authentification et chat en temps réel</h3><ul class="chips" style="margin-top:8px"><li>API REST</li><li>AJAX</li><li>JSON</li><li>WebSocket</li></ul></li>
+<li><span class="when">ISEN</span><h3>Calculateur de distances sur la carte de France</h3><ul class="chips" style="margin-top:8px"><li>C++</li><li>SQL</li><li>Qt</li></ul></li>
+<li><span class="when">ISEN A1</span><h3>Site d'arbre généalogique</h3><ul class="chips" style="margin-top:8px"><li>C</li><li>HTML</li><li>CSS</li></ul></li>
 </ul>`],
 certifs:['Certifications','Cisco et Alcatel-Lucent',`
 <div class="cert">
@@ -174,6 +178,8 @@ contact:['Contact','Une idée de stage ? Écris-moi',`
 <div class="row"><span class="big" id="mail">anitapesselc@gmail.com</span><button class="btn" id="cp">Copier</button></div>
 <p class="sub" style="margin:0 0 4px">LinkedIn</p>
 <div class="row"><a class="btn" href="https://www.linkedin.com/in/anita-pessel" target="_blank" rel="noopener">linkedin.com/in/anita-pessel</a></div>
+<p class="sub" style="margin:0 0 4px">GitHub</p>
+<div class="row"><a class="btn" href="https://github.com/Niniblbl" target="_blank" rel="noopener">github.com/Niniblbl</a></div>
 <p class="sub" style="margin:0">Brest, Finistère (mobile) · Permis B</p>`]
 };
 const L=[['Français','Langue maternelle',6,'Natif'],['Anglais','TOEIC',4,'B2'],['Espagnol','',3,'B1']];
