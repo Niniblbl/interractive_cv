@@ -1,4 +1,4 @@
-# Le bureau d'Anita — CV interactif en 3D
+# Mon bureau — CV interactif en 3D
 
 **[Voir le site en ligne](https://niniblbl.github.io/interractive_cv/)**
 
